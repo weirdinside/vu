@@ -1,0 +1,126 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: #1a1715;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  /* height: 100px; */
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.logo_text {
+  font-family: "Rebelton Extended", sans-serif;
+  font-weight: 400;
+  padding: 0px clamp(5px, 2vw, 20px) 0;
+  margin: 0;
+}
+
+.vu_meter {
+  width: 120px;
+}
+
+.logout_btn {
+  font-family: "Rebelton Extended", sans-serif;
+  font-size: 11px;
+  color: #666;
+  background: none;
+  border: 1px solid #333;
+  padding: 6px 14px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.logout_btn:hover {
+  color: #E8320A;
+  border-color: #E8320A;
+}
+
+.menu_wrapper {
+  display: none;
+  position: relative;
+}
+
+.menu_btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+}
+
+.menu_btn span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #666;
+  transition: background-color 0.15s;
+}
+
+.menu_btn:hover span {
+  background-color: #E8320A;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background: #1a1715;
+  border: 1px solid #333;
+  min-width: 140px;
+  z-index: 50;
+}
+
+.dropdown button {
+  font-family: "Rebelton Extended", sans-serif;
+  font-size: 11px;
+  color: #666;
+  background: none;
+  border: none;
+  padding: 10px 16px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: color 0.15s, background-color 0.15s;
+}
+
+.dropdown button:hover {
+  color: #E8320A;
+  background-color: #222;
+}
+
+.main {
+}
+
+.projects {
+}
+
+@media (max-width: 750px) {
+  .vu_meter {
+    display: none;
+  }
+
+  .logout_btn {
+    display: none;
+  }
+
+  .menu_wrapper {
+    display: block;
+  }
+}
